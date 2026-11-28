@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Ajibola Aishat: Website Designer and AI Automation Specialist.">
-<meta name="theme-color" content="#130A15">
+<meta name="theme-color" content="#FBF4EF">
 <title>Ajibola Aishat Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -331,6 +331,25 @@ dialog.lb .xbtn{position:absolute;top:8px;right:8px}
   .js .rise.down{transform:none}
   *,*::before,*::after{animation-duration:1ms!important;transition-duration:1ms!important}
 }
+/* layout: cluster first, centred */
+.hero{grid-template-columns:1fr!important;justify-items:center;text-align:center;padding-block:28px 64px!important;gap:24px!important}
+.hero .cluster{order:-1;width:min(640px,100%);max-width:none;justify-self:center}
+.hero > div:not(.cluster){max-width:720px}
+.hero .lede{margin-inline:auto}
+.hero .ctas,.hero .socials{justify-content:center}
+.hero h1.serif{font-size:clamp(36px,4.6vw,64px)!important}
+
+:root{color-scheme:light;--bg:#FBF4EF;--bg-2:#FFF9F5;--card:#FFFFFF;--card-2:#F7EAE7;--line:#EBD9D3;--ink:#2A1426;--muted:#7A6470;--gold:#B07D2B;--gold-2:#C99A45;--gold-ink:#FFFFFF;--glow:rgba(222,150,160,.30)}
+body::after{background:radial-gradient(620px 460px at 12% 6%,rgba(240,170,185,.35),transparent 70%),radial-gradient(640px 520px at 92% 70%,rgba(230,190,120,.25),transparent 70%),radial-gradient(500px 400px at 60% 110%,rgba(240,170,185,.22),transparent 70%)!important}
+.nav-in{background:rgba(255,249,245,.82)!important}
+.bub .lbl,.me figcaption{background:rgba(255,255,255,.92)!important;box-shadow:0 4px 14px rgba(120,60,80,.08)}
+.bub .ball{border-color:#fff!important;box-shadow:0 0 0 2px var(--gold),0 12px 30px rgba(120,60,80,.18)!important}
+.bub.auto .ball{box-shadow:0 0 0 2px #B57AC4,0 12px 30px rgba(120,60,80,.18)!important}
+.bub .txt{color:#8A4F96!important;background:radial-gradient(circle at 30% 25%,rgba(200,150,215,.35),#F5EAF7 75%)!important}
+.me img{border-color:#fff!important;box-shadow:0 0 0 3px var(--gold),0 0 0 12px rgba(214,150,160,.18),0 20px 60px rgba(160,90,110,.25)!important}
+.links line.web{stroke:rgba(176,125,43,.55)!important}.links line.auto{stroke:rgba(150,90,170,.5)!important}
+.hero .role{color:#8A4F8F!important}
+.legend .auto::before{border-color:#B57AC4!important}
 </style>
 </head>
 <body>
@@ -373,7 +392,7 @@ dialog.lb .xbtn{position:absolute;top:8px;right:8px}
     </div>
     <div class="cluster" id="work" aria-label="My projects">
       <svg class="links" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><circle cx="50" cy="50" r="27"/><circle cx="50" cy="50" r="38"/><line x1="50" y1="50" x2="50" y2="12" class="web"/><line x1="50" y1="50" x2="76.9" y2="23.1" class="web"/><line x1="50" y1="50" x2="88" y2="50" class="web"/><line x1="50" y1="50" x2="76.9" y2="76.9" class="web"/><line x1="50" y1="50" x2="50" y2="88" class="web"/><line x1="50" y1="50" x2="23.1" y2="76.9" class="auto"/><line x1="50" y1="50" x2="12" y2="50" class="auto"/><line x1="50" y1="50" x2="23.1" y2="23.1" class="auto"/></svg>
-      <figure class="me"><img src="img/portrait.jpg" alt="Ajibola Aishat" width="560" height="560"><figcaption><i aria-hidden="true"></i>Available for projects</figcaption></figure>
+      <figure class="me"><img src="img/portrait-wide.jpg" alt="Ajibola Aishat" width="640" height="640"><figcaption><i aria-hidden="true"></i>Available for projects</figcaption></figure>
       <a class="bub web" href="#camorra" style="left:50%;top:12%;--d:0.0s"><span class="ball"><img src="img/camorra-cover.jpg" alt="" style="object-position:50% 50%"></span><span class="lbl">Camorra Hair</span></a>
       <a class="bub web" href="#strut" style="left:76.9%;top:23.1%;--d:0.6s"><span class="ball"><img src="img/strut-laptop.jpg" alt="" style="object-position:74% 45%"></span><span class="lbl">Strut</span></a>
       <a class="bub web" href="#blush" style="left:88%;top:50%;--d:1.2s"><span class="ball"><img src="img/blush-laptop.jpg" alt="" style="object-position:20% 50%"></span><span class="lbl">Blush</span></a>
