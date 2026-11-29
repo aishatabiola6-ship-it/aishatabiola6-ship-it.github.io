@@ -350,6 +350,18 @@ body::after{background:radial-gradient(620px 460px at 12% 6%,rgba(240,170,185,.3
 .links line.web{stroke:rgba(176,125,43,.55)!important}.links line.auto{stroke:rgba(150,90,170,.5)!important}
 .hero .role{color:#8A4F8F!important}
 .legend .auto::before{border-color:#B57AC4!important}
+
+/* moving branches */
+.links line{stroke-dasharray:4 7!important;animation:flow 1.6s linear var(--d,0s) infinite}
+.links line.web{stroke:rgba(176,125,43,.75)!important}.links line.auto{stroke:rgba(150,90,170,.7)!important}
+@keyframes flow{to{stroke-dashoffset:-22}}
+.links circle{transform-origin:50% 50%;transform-box:view-box;animation:pulse 4s ease-in-out infinite}
+.links circle + circle{animation-delay:2s}
+@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+.bub .ball{animation:float 6s ease-in-out var(--d) infinite,sway 9s ease-in-out var(--d) infinite}
+@keyframes sway{0%,100%{rotate:0deg}50%{rotate:2deg}}
+@media (prefers-reduced-motion:reduce){.links line,.links circle,.bub .ball{animation:none!important}}
+.video-wrap{margin-top:24px;max-width:300px}.video-wrap video{width:100%;height:auto;border-radius:18px;border:1px solid var(--line);background:#000;display:block}
 </style>
 </head>
 <body>
@@ -379,7 +391,7 @@ body::after{background:radial-gradient(620px 460px at 12% 6%,rgba(240,170,185,.3
       <p class="hi">Portfolio · 2026</p>
       <h1 class="serif">Systems that run the <em>busywork</em>, so the business can run itself.</h1>
       <p class="role">Website Designer · AI Automation Specialist</p>
-      <p class="lede">I design websites and online stores for brands, and I set up the systems behind them, so orders, payments and customer messages take care of themselves. Here are eight things I've built, clustered around me. Tap any one to see how it works.</p>
+      <p class="lede">I design websites and online stores for brands, and I set up the systems behind them, so orders, payments and customer messages take care of themselves. Here are nine things I've built, clustered around me. Tap any one to see how it works.</p>
       <div class="ctas">
         <a class="btn gold" href="#contact">Hire me</a>
         <a class="btn" href="#work">See my work</a>
@@ -391,16 +403,17 @@ body::after{background:radial-gradient(620px 460px at 12% 6%,rgba(240,170,185,.3
       </div>
     </div>
     <div class="cluster" id="work" aria-label="My projects">
-      <svg class="links" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><circle cx="50" cy="50" r="27"/><circle cx="50" cy="50" r="38"/><line x1="50" y1="50" x2="50" y2="12" class="web"/><line x1="50" y1="50" x2="76.9" y2="23.1" class="web"/><line x1="50" y1="50" x2="88" y2="50" class="web"/><line x1="50" y1="50" x2="76.9" y2="76.9" class="web"/><line x1="50" y1="50" x2="50" y2="88" class="web"/><line x1="50" y1="50" x2="23.1" y2="76.9" class="auto"/><line x1="50" y1="50" x2="12" y2="50" class="auto"/><line x1="50" y1="50" x2="23.1" y2="23.1" class="auto"/></svg>
+      <svg class="links" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><circle cx="50" cy="50" r="27"/><circle cx="50" cy="50" r="39"/><line x1="50" y1="50" x2="50.0" y2="11.0" class="web" style="--d:0.00s"/><line x1="50" y1="50" x2="75.1" y2="20.1" class="web" style="--d:0.35s"/><line x1="50" y1="50" x2="88.4" y2="43.2" class="web" style="--d:0.70s"/><line x1="50" y1="50" x2="83.8" y2="69.5" class="web" style="--d:1.05s"/><line x1="50" y1="50" x2="63.3" y2="86.6" class="web" style="--d:1.40s"/><line x1="50" y1="50" x2="36.7" y2="86.6" class="web" style="--d:1.75s"/><line x1="50" y1="50" x2="16.2" y2="69.5" class="auto" style="--d:2.10s"/><line x1="50" y1="50" x2="11.6" y2="43.2" class="auto" style="--d:2.45s"/><line x1="50" y1="50" x2="24.9" y2="20.1" class="auto" style="--d:2.80s"/></svg>
       <figure class="me"><img src="img/portrait-wide.jpg" alt="Ajibola Aishat" width="640" height="640"><figcaption><i aria-hidden="true"></i>Available for projects</figcaption></figure>
-      <a class="bub web" href="#camorra" style="left:50%;top:12%;--d:0.0s"><span class="ball"><img src="img/camorra-cover.jpg" alt="" style="object-position:50% 50%"></span><span class="lbl">Camorra Hair</span></a>
-      <a class="bub web" href="#strut" style="left:76.9%;top:23.1%;--d:0.6s"><span class="ball"><img src="img/strut-laptop.jpg" alt="" style="object-position:74% 45%"></span><span class="lbl">Strut</span></a>
-      <a class="bub web" href="#blush" style="left:88%;top:50%;--d:1.2s"><span class="ball"><img src="img/blush-laptop.jpg" alt="" style="object-position:20% 50%"></span><span class="lbl">Blush</span></a>
-      <a class="bub web" href="#unboxd" style="left:76.9%;top:76.9%;--d:1.8s"><span class="ball"><img src="img/unboxd-cover.jpg" alt="" style="object-position:50% 50%"></span><span class="lbl">Unboxd</span></a>
-      <a class="bub web" href="#preshy" style="left:50%;top:88%;--d:2.4s"><span class="ball"><img src="img/preshy-desktop.jpg" alt="" style="object-position:55% 45%"></span><span class="lbl">Preshy Emporium</span></a>
-      <a class="bub auto" href="#prime" style="left:23.1%;top:76.9%;--d:3.0s"><span class="ball"><img src="img/prime-workflow.jpg" alt="" style="object-position:50% 50%"></span><span class="lbl">Prime Publishers</span></a>
-      <a class="bub auto" href="#lead-bot" style="left:12%;top:50%;--d:3.6s"><span class="ball"><img src="img/bot-workflow.jpg" alt="" style="object-position:45% 50%"></span><span class="lbl">Lead Bot</span></a>
-      <a class="bub auto" href="#consultant" style="left:23.1%;top:23.1%;--d:4.2s"><span class="ball"><span class="txt">Audit<br>&amp; SOP</span></span><span class="lbl">Consultant SOP</span></a>
+      <a class="bub web" href="#camorra" style="left:50.0%;top:11.0%;--d:0.0s"><span class="ball"><img src="img/camorra-cover.jpg" alt="" style="object-position:50% 50%"></span><span class="lbl">Camorra Hair</span></a>
+      <a class="bub web" href="#strut" style="left:75.1%;top:20.1%;--d:0.6s"><span class="ball"><img src="img/strut-laptop.jpg" alt="" style="object-position:74% 45%"></span><span class="lbl">Strut</span></a>
+      <a class="bub web" href="#blush" style="left:88.4%;top:43.2%;--d:1.2s"><span class="ball"><img src="img/blush-laptop.jpg" alt="" style="object-position:20% 50%"></span><span class="lbl">Blush</span></a>
+      <a class="bub web" href="#unboxd" style="left:83.8%;top:69.5%;--d:1.8s"><span class="ball"><img src="img/unboxd-cover.jpg" alt="" style="object-position:50% 50%"></span><span class="lbl">Unboxd</span></a>
+      <a class="bub web" href="#sillage" style="left:63.3%;top:86.6%;--d:2.4s"><span class="ball"><img src="img/sillage-cover.jpg" alt="" style="object-position:50% 50%"></span><span class="lbl">Sillage</span></a>
+      <a class="bub web" href="#preshy" style="left:36.7%;top:86.6%;--d:3.0s"><span class="ball"><img src="img/preshy-desktop.jpg" alt="" style="object-position:55% 45%"></span><span class="lbl">Preshy Emporium</span></a>
+      <a class="bub auto" href="#prime" style="left:16.2%;top:69.5%;--d:3.6s"><span class="ball"><img src="img/prime-workflow.jpg" alt="" style="object-position:50% 50%"></span><span class="lbl">Prime Publishers</span></a>
+      <a class="bub auto" href="#lead-bot" style="left:11.6%;top:43.2%;--d:4.2s"><span class="ball"><img src="img/bot-workflow.jpg" alt="" style="object-position:45% 50%"></span><span class="lbl">Lead Bot</span></a>
+      <a class="bub auto" href="#consultant" style="left:24.9%;top:20.1%;--d:4.8s"><span class="ball"><span class="txt">Audit<br>&amp; SOP</span></span><span class="lbl">Consultant SOP</span></a>
       <p class="legend"><span class="web">Websites</span><span class="auto">Automation</span> · Tap a project to explore</p>
     </div>
   </section>
@@ -526,9 +539,31 @@ body::after{background:radial-gradient(620px 460px at 12% 6%,rgba(240,170,185,.3
     </div>
   </article>
 
+  <article class="case-inline" id="sillage">
+    <div class="wrap">
+  <p class="label">05 · Perfume store</p>
+  <h2 style="margin-top:10px"><em class="acc">Sillage</em></h2>
+  <dl class="meta"><div><dt>Product</dt><dd>Colognes &amp; perfumes</dd></div><div><dt>Role</dt><dd>Design &amp; build</dd></div><div><dt>Hosting</dt><dd>Cloudflare Pages</dd></div></dl>
+  <div class="case-cta"><a class="btn gold" href="https://sillage-site.pages.dev/" target="_blank" rel="noopener">View the live site &nearr;</a></div>
+  <div class="two">
+    <div><h4>The brief</h4><p class="prose">Sillage sells designer and Arabian fragrances, from Dior, Versace and Azzaro to Lattafa and Afnan, for him, for her and unisex. Perfume is hard to choose online, so the store had to feel luxurious, help shoppers find a scent by family, and make ordering as easy as sending a WhatsApp message.</p></div>
+    <div><h4>What I built</h4><ul class="ticks"><li>A chocolate-and-cream luxury design with a brand reveal and a featured perfume before sign-in.</li><li>For Her and For Him looks: a soft rose style and a black-and-steel style that change the whole shop.</li><li>Filters by who it's for and by scent family (Fresh, Woody, Amber, Floral, Oud, Gourmand), with size choices.</li><li>Checkout with delivery fees by state; the order opens in WhatsApp, ready to send.</li><li>Accounts confirmed with an email code, plus welcome and order emails sent from Gmail through Google Apps Script.</li></ul></div>
+  </div>
+  <div class="flow"><ol><li><div class="node"><div class="ty">Welcome</div><div class="nm">Brand reveal</div></div></li><li><div class="node"><div class="ty">Account</div><div class="nm">Email code</div></div></li><li><div class="node"><div class="ty">Shop</div><div class="nm">Her, him, family</div></div></li><li><div class="node"><div class="ty">Product</div><div class="nm">Pick a size</div></div></li><li><div class="node"><div class="ty">Delivery</div><div class="nm">Fee by state</div></div></li><li><div class="node"><div class="ty">WhatsApp</div><div class="nm">Order sent</div></div></li></ol></div>
+  <div class="gal g4" style="margin-top:28px">
+    <figure class="shot"><button type="button" data-cap="Welcome page, sign-in and the welcome inbox."><img src="img/sillage-welcome.jpg" alt="Sillage welcome and sign-in screens" width="720" height="840"></button><figcaption>Welcome &amp; sign-in</figcaption></figure>
+    <figure class="shot"><button type="button" data-cap="Home with the featured Sauvage, For Her and For Him."><img src="img/sillage-shop.jpg" alt="Sillage shop screens" width="720" height="840"></button><figcaption>Shop</figcaption></figure>
+    <figure class="shot"><button type="button" data-cap="Delivery details, fee by state and the order confirmation."><img src="img/sillage-checkout.jpg" alt="Sillage checkout screens" width="720" height="840"></button><figcaption>Checkout</figcaption></figure>
+    <figure class="shot"><button type="button" data-cap="Welcome and order confirmation emails."><img src="img/sillage-emails.jpg" alt="Sillage emails" width="720" height="840"></button><figcaption>Emails</figcaption></figure>
+  </div>
+  <div class="video-wrap"><video controls muted playsinline preload="none" poster="img/sillage-demo-poster.jpg"><source src="img/sillage-demo.mp4" type="video/mp4"></video><p class="muted" style="font-size:13px;margin-top:8px">Demo video: a walk through Sillage on a phone.</p></div>
+      <p class="back"><a href="#work">&uarr; Back to all projects</a></p>
+    </div>
+  </article>
+
   <article class="case-inline" id="preshy">
     <div class="wrap">
-  <p class="label">05 · E-commerce website</p>
+  <p class="label">06 · E-commerce website</p>
   <h2 style="margin-top:10px">Preshy <em class="acc">Emporium</em></h2>
   <dl class="meta"><div><dt>Client</dt><dd>Intimate wellness boutique</dd></div><div><dt>Role</dt><dd>Design, build &amp; automation</dd></div><div><dt>Payments</dt><dd>Flutterwave</dd></div></dl>
   <div class="case-cta"><a class="btn gold" href="https://preshy-emporium.netlify.app/" target="_blank" rel="noopener">View the live site &nearr;</a></div>
@@ -550,7 +585,7 @@ body::after{background:radial-gradient(620px 460px at 12% 6%,rgba(240,170,185,.3
 
   <article class="case-inline" id="prime">
     <div class="wrap">
-  <p class="label">06 · Sales process automation</p>
+  <p class="label">07 · Sales process automation</p>
   <h2 style="margin-top:10px">Prime Publishers, <em class="acc">off paper</em></h2>
   <dl class="meta"><div><dt>Client</dt><dd>Book production business</dd></div><div><dt>Stack</dt><dd>n8n · Google Sheets</dd></div><div><dt>Alerts</dt><dd>Telegram · Email</dd></div></dl>
   <div class="case-cta"><a class="btn gold" href="https://prime-publisher-books.netlify.app/" target="_blank" rel="noopener">View the live project &nearr;</a></div>
@@ -582,7 +617,7 @@ body::after{background:radial-gradient(620px 460px at 12% 6%,rgba(240,170,185,.3
 
   <article class="case-inline" id="lead-bot">
     <div class="wrap">
-  <p class="label">07 · Conversational lead capture</p>
+  <p class="label">08 · Conversational lead capture</p>
   <h2 style="margin-top:10px">PRIME <em class="acc">Lead Bot</em></h2>
   <dl class="meta"><div><dt>Channel</dt><dd>Telegram</dd></div><div><dt>Stack</dt><dd>n8n · Sheets · Gmail</dd></div><div><dt>Output</dt><dd>Lead + email + alert</dd></div></dl>
   <div class="two">
@@ -602,7 +637,7 @@ body::after{background:radial-gradient(620px 460px at 12% 6%,rgba(240,170,185,.3
 
   <article class="case-inline" id="consultant">
     <div class="wrap">
-  <p class="label">08 · AI audit, workflow &amp; SOP · Training project</p>
+  <p class="label">09 · AI audit, workflow &amp; SOP · Training project</p>
   <h2 style="margin-top:10px">Lead follow-up for a <em class="acc">solo consultant</em></h2>
   <dl class="meta"><div><dt>Brief</dt><dd>"James", boutique solo consultant</dd></div><div><dt>Programme</dt><dd>TIBA AI Authority Challenge</dd></div><div><dt>Stack</dt><dd>Zapier · AI · Gmail · Sheets</dd></div></dl>
   <p class="note" style="margin-top:20px">This was a training brief from TIBA Academy's AI Authority Challenge, not a paid client. It shows how I audit a business and design an automation from start to finish.</p>
