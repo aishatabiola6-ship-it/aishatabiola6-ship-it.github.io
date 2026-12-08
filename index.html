@@ -364,27 +364,6 @@ body::after{background:radial-gradient(620px 460px at 12% 6%,rgba(240,170,185,.3
 .video-wrap{margin-top:24px;max-width:300px}.video-wrap video{width:100%;height:auto;border-radius:18px;border:1px solid var(--line);background:#000;display:block}
 .bub{width:13%!important}.bub .lbl{font-size:11px;padding:2px 7px}
 @media (max-width:560px){.bub .lbl{font-size:9px;padding:1px 5px}}
-
-/* remake: short home, one page per project */
-.case-inline{display:none;padding-block:28px 64px!important;border-top:0!important}
-.case-inline.on{display:block}
-body.viewing main > section,body.viewing footer{display:none}
-.back-top{display:inline-flex;align-items:center;gap:6px;margin-bottom:22px;font-size:14px;font-weight:600;color:var(--muted);text-decoration:none;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card)}
-.back-top:hover{color:var(--gold);border-color:var(--gold)}
-.pn{display:flex;justify-content:space-between;gap:12px;margin-top:40px;padding-top:20px;border-top:1px solid var(--line)}
-.pn a{display:flex;flex-direction:column;gap:2px;text-decoration:none;padding:12px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);min-width:0;max-width:48%}
-.pn a small{font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-.pn a b{font-size:16px}
-.pn a:last-child{text-align:right;margin-left:auto}
-.pn a:hover{border-color:var(--gold)}
-section.block{padding-block:64px!important}
-.big{font-size:clamp(32px,6vw,72px)!important}
-footer{padding-block:28px!important;margin-top:0!important}
-.about{align-items:center}
-.cert-row{display:flex;gap:16px;align-items:center;margin-top:24px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
-.cert-mini{width:84px;flex:none}
-.cert-mini button{border-radius:10px}
-.about .tools{margin-top:16px}
 </style>
 </head>
 <body>
@@ -396,7 +375,13 @@ footer{padding-block:28px!important;margin-top:0!important}
   <div class="wrap">
     <div class="nav-in">
       <a class="logo" href="#top">Ajibola Aishat</a>
-      <nav class="nav-links" aria-label="Sections"><a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+      <nav class="nav-links" aria-label="Sections">
+        <a href="#process">Process</a>
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
       <a class="btn gold" href="#contact">Hire me</a>
     </div>
   </div>
@@ -408,7 +393,7 @@ footer{padding-block:28px!important;margin-top:0!important}
       <p class="hi">Portfolio · 2026</p>
       <h1 class="serif">Systems that run the <em>busywork</em>, so the business can run itself.</h1>
       <p class="role">Website Designer · AI Automation Specialist</p>
-      <p class="lede">I design websites and online stores for brands, and I set up the systems behind them, so orders, payments and customer messages take care of themselves. Tap any project around me to see how I built it.</p>
+      <p class="lede">I design websites and online stores for brands, and I set up the systems behind them, so orders, payments and customer messages take care of themselves. Here are thirteen things I've built, clustered around me. Tap any one to see how it works.</p>
       <div class="ctas">
         <a class="btn gold" href="#contact">Hire me</a>
         <a class="btn" href="#work">See my work</a>
@@ -439,6 +424,20 @@ footer{padding-block:28px!important;margin-top:0!important}
     </div>
   </section>
 
+  <section class="block process" id="process">
+    <div class="wrap">
+      <p class="label" style="text-align:center">How I work</p>
+      <h2 class="rise" style="margin-top:14px">Ideas <span class="arrow">&rarr;</span> <em class="acc">Systems</em></h2>
+      <p class="sub">I turn a brand's goals into a website people enjoy using, then connect the busywork behind it so the business runs smoothly.</p>
+      <div class="steps">
+        <div class="step rise"><span class="n">01 · Understand</span><h3>Listen first</h3><p>I learn how the business sells, where time is lost and what customers need.</p></div>
+        <div class="step rise"><span class="n">02 · Design</span><h3>Shape the experience</h3><p>Pages, products and checkout laid out so buying feels easy on any phone.</p></div>
+        <div class="step rise"><span class="n">03 · Build</span><h3>Make it real</h3><p>A fast website or store, tested on phone and laptop, ready to share.</p></div>
+        <div class="step rise"><span class="n">04 · Automate</span><h3>Take out the busywork</h3><p>Orders, payments, alerts and follow-ups that run on their own.</p></div>
+      </div>
+    </div>
+  </section>
+
   <section class="block" id="services">
     <div class="wrap">
       <div class="head center"><p class="label">What I do</p><h2>Services</h2></div>
@@ -451,9 +450,8 @@ footer{padding-block:28px!important;margin-top:0!important}
     </div>
   </section>
 
-  <article class="case-inline" data-case id="camorra">
+  <article class="case-inline" id="camorra">
     <div class="wrap">
-  <a class="back-top" href="#work">&larr; All projects</a>
   <p class="label">01 · Website &amp; mobile shopping experience</p>
   <h2 style="margin-top:10px">Camorra <em class="acc">Hair</em></h2>
   <dl class="meta"><div><dt>Client</dt><dd>Camorra Hair, Lagos</dd></div><div><dt>Role</dt><dd>Design &amp; build</dd></div><div><dt>Scope</dt><dd>Shop to doorstep</dd></div></dl>
@@ -469,13 +467,12 @@ footer{padding-block:28px!important;margin-top:0!important}
     <figure class="shot tall"><button type="button" data-cap="Catalogue: each unit card shows length, texture, price and a video badge."><img src="img/camorra-grid.jpg" alt="Camorra Hair catalogue grid"></button><figcaption>Catalogue grid</figcaption></figure>
     <figure class="shot tall"><button type="button" data-cap="Unit details: video, rating, length options and a live-priced Add to bag button."><img src="img/camorra-detail.jpg" alt="Copper Cinnamon unit detail page"></button><figcaption>Unit details</figcaption></figure>
   </div>
-      <nav class="pn" aria-label="More projects"></nav>
+      <p class="back"><a href="#work">&uarr; Back to all projects</a></p>
     </div>
   </article>
 
-  <article class="case-inline" data-case id="strut">
+  <article class="case-inline" id="strut">
     <div class="wrap">
-  <a class="back-top" href="#work">&larr; All projects</a>
   <p class="label">02 · E-commerce website</p>
   <h2 style="margin-top:10px"><em class="acc">Strut</em></h2>
   <dl class="meta"><div><dt>Brand</dt><dd>Women's footwear, Nigeria</dd></div><div><dt>Role</dt><dd>Design &amp; build</dd></div><div><dt>Range</dt><dd>78 styles · EU 36–42</dd></div></dl>
@@ -498,13 +495,12 @@ footer{padding-block:28px!important;margin-top:0!important}
     <figure class="shot"><button type="button" data-cap="Our story, how to order, and Request a pair on WhatsApp."><img src="img/strut-mk-story.jpg" alt="Strut phone screens: Story &amp; how to order" width="1080" height="816"></button><figcaption>Story &amp; how to order</figcaption></figure>
   </div>
   <figure class="shot" style="margin-top:12px"><button type="button" data-cap="Bag, delivery details, and checkout with Standard, Express or Pickup and Card, Bank transfer or Pay on delivery."><img src="img/strut-mk-checkout.jpg" alt="Strut bag and checkout screens" width="1080" height="816"></button><figcaption>Bag &amp; checkout</figcaption></figure>
-      <nav class="pn" aria-label="More projects"></nav>
+      <p class="back"><a href="#work">&uarr; Back to all projects</a></p>
     </div>
   </article>
 
-  <article class="case-inline" data-case id="blush">
+  <article class="case-inline" id="blush">
     <div class="wrap">
-  <a class="back-top" href="#work">&larr; All projects</a>
   <p class="label">03 · Online beauty store</p>
   <h2 style="margin-top:10px"><em class="acc">Blush</em></h2>
   <dl class="meta"><div><dt>Product</dt><dd>Makeup &amp; beauty</dd></div><div><dt>Role</dt><dd>Design &amp; build</dd></div><div><dt>Scope</dt><dd>Shop to order email</dd></div></dl>
@@ -523,13 +519,12 @@ footer{padding-block:28px!important;margin-top:0!important}
     <figure class="shot"><button type="button" data-cap="Face products: foundations, contour, powders and sponges."><img src="img/blush-mk-face.jpg" alt="Blush on three phones: Face products: foundations, contour, powders and sponges" width="1400" height="1024" loading="lazy"></button><figcaption>Face &amp; foundation</figcaption></figure>
     <figure class="shot"><button type="button" data-cap="Shade help, the Blush promise and answers to common questions."><img src="img/blush-mk-help.jpg" alt="Blush on three phones: Shade help, the Blush promise and answers to common questions" width="1400" height="1024" loading="lazy"></button><figcaption>Shade help &amp; FAQ</figcaption></figure>
   </div>
-      <nav class="pn" aria-label="More projects"></nav>
+      <p class="back"><a href="#work">&uarr; Back to all projects</a></p>
     </div>
   </article>
 
-  <article class="case-inline" data-case id="unboxd">
+  <article class="case-inline" id="unboxd">
     <div class="wrap">
-  <a class="back-top" href="#work">&larr; All projects</a>
   <p class="label">04 · Gadget store app</p>
   <h2 style="margin-top:10px"><em class="acc">Unboxd</em></h2>
   <dl class="meta"><div><dt>Product</dt><dd>Phones, laptops &amp; audio</dd></div><div><dt>Role</dt><dd>Design &amp; build</dd></div><div><dt>Hosting</dt><dd>Cloudflare</dd></div></dl>
@@ -546,13 +541,12 @@ footer{padding-block:28px!important;margin-top:0!important}
     <figure class="shot"><button type="button" data-cap="iPhone list with sorting, the product page and Spotlight."><img src="img/unboxd-mk-shop.jpg" alt="Unboxd on three phones: iPhone list with sorting, the product page and Spotlight" width="1080" height="790" loading="lazy"></button><figcaption>Shop &amp; product</figcaption></figure>
     <figure class="shot"><button type="button" data-cap="Payment, order confirmed and the account with past orders."><img src="img/unboxd-mk-checkout.jpg" alt="Unboxd on three phones: Payment, order confirmed and the account with past orders" width="1080" height="790" loading="lazy"></button><figcaption>Checkout &amp; orders</figcaption></figure>
   </div>
-      <nav class="pn" aria-label="More projects"></nav>
+      <p class="back"><a href="#work">&uarr; Back to all projects</a></p>
     </div>
   </article>
 
-  <article class="case-inline" data-case id="sillage">
+  <article class="case-inline" id="sillage">
     <div class="wrap">
-  <a class="back-top" href="#work">&larr; All projects</a>
   <p class="label">05 · Perfume store</p>
   <h2 style="margin-top:10px"><em class="acc">Sillage</em></h2>
   <dl class="meta"><div><dt>Product</dt><dd>Colognes &amp; perfumes</dd></div><div><dt>Role</dt><dd>Design &amp; build</dd></div><div><dt>Hosting</dt><dd>Cloudflare Pages</dd></div></dl>
@@ -569,13 +563,12 @@ footer{padding-block:28px!important;margin-top:0!important}
     <figure class="shot"><button type="button" data-cap="For Him: a black-and-steel look, the shop, and the Bleu de Chanel product page."><img src="img/sillage-mk-him.jpg" alt="Sillage on three phones: For Him look" width="1080" height="780"></button><figcaption>For Him look</figcaption></figure>
   </div>
   <div class="video-wrap"><video controls muted playsinline preload="none" poster="img/sillage-demo-poster.jpg"><source src="img/sillage-demo.mp4" type="video/mp4"></video><p class="muted" style="font-size:13px;margin-top:8px">Demo video: a walk through Sillage on a phone.</p></div>
-      <nav class="pn" aria-label="More projects"></nav>
+      <p class="back"><a href="#work">&uarr; Back to all projects</a></p>
     </div>
   </article>
 
-  <article class="case-inline" data-case id="pearl">
+  <article class="case-inline" id="pearl">
     <div class="wrap">
-  <a class="back-top" href="#work">&larr; All projects</a>
   <p class="label">06 · Bubble tea shop</p>
   <h2 style="margin-top:10px"><em class="acc">Pearl Pop</em></h2>
   <dl class="meta"><div><dt>Business</dt><dd>Bubble tea, Ikeja</dd></div><div><dt>Role</dt><dd>Design &amp; build</dd></div><div><dt>Hosting</dt><dd>Cloudflare Pages</dd></div></dl>
@@ -589,13 +582,12 @@ footer{padding-block:28px!important;margin-top:0!important}
     <figure class="shot"><button type="button" data-cap="Welcome screen, the flavour picker hero and the menu."><img src="img/pearl-mk-browse.jpg" alt="Pearl Pop on phones: Welcome, flavours &amp; menu" width="1200" height="889"></button><figcaption>Welcome, flavours &amp; menu</figcaption></figure>
     <figure class="shot"><button type="button" data-cap="Your order, Flutterwave payment and live order tracking."><img src="img/pearl-mk-order.jpg" alt="Pearl Pop on phones: Order, pay &amp; track" width="1200" height="889"></button><figcaption>Order, pay &amp; track</figcaption></figure>
   </div>
-      <nav class="pn" aria-label="More projects"></nav>
+      <p class="back"><a href="#work">&uarr; Back to all projects</a></p>
     </div>
   </article>
 
-  <article class="case-inline" data-case id="mma">
+  <article class="case-inline" id="mma">
     <div class="wrap">
-  <a class="back-top" href="#work">&larr; All projects</a>
   <p class="label">07 · Skincare studio &amp; shop</p>
   <h2 style="margin-top:10px">Mma <em class="acc">Skin Studio</em></h2>
   <dl class="meta"><div><dt>Business</dt><dd>Skincare studio, Lagos</dd></div><div><dt>Role</dt><dd>Design &amp; build</dd></div><div><dt>Built with</dt><dd>React, Supabase</dd></div></dl>
@@ -614,13 +606,12 @@ footer{padding-block:28px!important;margin-top:0!important}
     <figure class="shot"><button type="button" data-cap="Welcome back, the night routine and progress."><img src="img/mma-app.jpg" alt="Mma Skin Studio on phones: Welcome back" width="1200" height="903"></button><figcaption>Welcome back</figcaption></figure>
   </div>
   <div class="video-wrap"><video controls muted playsinline preload="none" poster="img/mma-demo-poster.jpg"><source src="img/mma-demo.mp4" type="video/mp4"></video><p class="muted" style="font-size:13px;margin-top:8px">Demo video: log in, explore the shop, book a consultation and follow a routine.</p></div>
-      <nav class="pn" aria-label="More projects"></nav>
+      <p class="back"><a href="#work">&uarr; Back to all projects</a></p>
     </div>
   </article>
 
-  <article class="case-inline" data-case id="bloom">
+  <article class="case-inline" id="bloom">
     <div class="wrap">
-  <a class="back-top" href="#work">&larr; All projects</a>
   <p class="label">08 · Period &amp; ovulation app</p>
   <h2 style="margin-top:10px"><em class="acc">Bloom</em></h2>
   <dl class="meta"><div><dt>Product</dt><dd>Cycle tracker app</dd></div><div><dt>Role</dt><dd>Design &amp; build</dd></div><div><dt>Hosting</dt><dd>Cloudflare Pages</dd></div></dl>
@@ -639,13 +630,12 @@ footer{padding-block:28px!important;margin-top:0!important}
     <figure class="shot"><button type="button" data-cap="Bloom in dark mode."><img src="img/bloom-dark.jpg" alt="Bloom on phones: Dark mode" width="1200" height="904"></button><figcaption>Dark mode</figcaption></figure>
   </div>
   <div class="video-wrap"><video controls muted playsinline preload="none" poster="img/bloom-demo-poster.jpg"><source src="img/bloom-demo.mp4" type="video/mp4"></video><p class="muted" style="font-size:13px;margin-top:8px">Demo video: setting up Bloom and using it day to day.</p></div>
-      <nav class="pn" aria-label="More projects"></nav>
+      <p class="back"><a href="#work">&uarr; Back to all projects</a></p>
     </div>
   </article>
 
-  <article class="case-inline" data-case id="keyhaven">
+  <article class="case-inline" id="keyhaven">
     <div class="wrap">
-  <a class="back-top" href="#work">&larr; All projects</a>
   <p class="label">09 · Shortlet booking site</p>
   <h2 style="margin-top:10px">Keyhaven <em class="acc">Stays</em></h2>
   <dl class="meta"><div><dt>Business</dt><dd>Shortlets, Lagos &amp; Abuja</dd></div><div><dt>Role</dt><dd>Design &amp; build</dd></div><div><dt>Hosting</dt><dd>Cloudflare</dd></div></dl>
@@ -659,13 +649,12 @@ footer{padding-block:28px!important;margin-top:0!important}
     <figure class="shot"><button type="button" data-cap="Welcome, home and the shortlet collection."><img src="img/keyhaven-mk-browse.jpg" alt="Keyhaven Stays on phones: Welcome &amp; apartments" width="1200" height="741"></button><figcaption>Welcome &amp; apartments</figcaption></figure>
     <figure class="shot"><button type="button" data-cap="An apartment page and the calendar with nightly prices."><img src="img/keyhaven-mk-book.jpg" alt="Keyhaven Stays on phones: Apartment &amp; booking" width="1200" height="741"></button><figcaption>Apartment &amp; booking</figcaption></figure>
   </div>
-      <nav class="pn" aria-label="More projects"></nav>
+      <p class="back"><a href="#work">&uarr; Back to all projects</a></p>
     </div>
   </article>
 
-  <article class="case-inline" data-case id="preshy">
+  <article class="case-inline" id="preshy">
     <div class="wrap">
-  <a class="back-top" href="#work">&larr; All projects</a>
   <p class="label">10 · E-commerce website</p>
   <h2 style="margin-top:10px">Preshy <em class="acc">Emporium</em></h2>
   <dl class="meta"><div><dt>Client</dt><dd>Intimate wellness boutique</dd></div><div><dt>Role</dt><dd>Design, build &amp; automation</dd></div><div><dt>Payments</dt><dd>Flutterwave</dd></div></dl>
@@ -682,13 +671,12 @@ footer{padding-block:28px!important;margin-top:0!important}
     <figure class="shot tall"><button type="button" data-cap="Product page: photos, colours, price and Add to bag."><img src="img/preshy-product.jpg" alt="Product page"></button><figcaption>Product page</figcaption></figure>
     <figure class="shot tall"><button type="button" data-cap="Bag: quantities, subtotal and checkout."><img src="img/preshy-bag.jpg" alt="Bag and checkout"></button><figcaption>Bag &amp; checkout</figcaption></figure>
   </div>
-      <nav class="pn" aria-label="More projects"></nav>
+      <p class="back"><a href="#work">&uarr; Back to all projects</a></p>
     </div>
   </article>
 
-  <article class="case-inline" data-case id="prime">
+  <article class="case-inline" id="prime">
     <div class="wrap">
-  <a class="back-top" href="#work">&larr; All projects</a>
   <p class="label">11 · Sales process automation</p>
   <h2 style="margin-top:10px">Prime Publishers, <em class="acc">off paper</em></h2>
   <dl class="meta"><div><dt>Client</dt><dd>Book production business</dd></div><div><dt>Stack</dt><dd>n8n · Google Sheets</dd></div><div><dt>Alerts</dt><dd>Telegram · Email</dd></div></dl>
@@ -715,13 +703,12 @@ footer{padding-block:28px!important;margin-top:0!important}
     <figure class="shot tall"><button type="button" data-cap="Emailed receipt with Order ID and next steps."><img src="img/prime-receipt.jpg" alt="Email receipt"></button><figcaption>Receipt</figcaption></figure>
     <figure class="shot tall"><button type="button" data-cap="The owner's 6 PM summary on Telegram."><img src="img/prime-report.jpg" alt="Daily report"></button><figcaption>Daily report</figcaption></figure>
   </div>
-      <nav class="pn" aria-label="More projects"></nav>
+      <p class="back"><a href="#work">&uarr; Back to all projects</a></p>
     </div>
   </article>
 
-  <article class="case-inline" data-case id="lead-bot">
+  <article class="case-inline" id="lead-bot">
     <div class="wrap">
-  <a class="back-top" href="#work">&larr; All projects</a>
   <p class="label">12 · Conversational lead capture</p>
   <h2 style="margin-top:10px">PRIME <em class="acc">Lead Bot</em></h2>
   <dl class="meta"><div><dt>Channel</dt><dd>Telegram</dd></div><div><dt>Stack</dt><dd>n8n · Sheets · Gmail</dd></div><div><dt>Output</dt><dd>Lead + email + alert</dd></div></dl>
@@ -736,13 +723,12 @@ footer{padding-block:28px!important;margin-top:0!important}
     <figure class="shot"><button type="button" data-cap="Conversation bot in n8n."><img src="img/bot-workflow.jpg" alt="Conversation bot workflow"></button><figcaption>Conversation bot</figcaption></figure>
     <figure class="shot"><button type="button" data-cap="Version 1: the /start-command bot."><img src="img/bot-build.jpg" alt="Sequential bot workflow"></button><figcaption>Version 1</figcaption></figure>
   </div>
-      <nav class="pn" aria-label="More projects"></nav>
+      <p class="back"><a href="#work">&uarr; Back to all projects</a></p>
     </div>
   </article>
 
-  <article class="case-inline" data-case id="consultant">
+  <article class="case-inline" id="consultant">
     <div class="wrap">
-  <a class="back-top" href="#work">&larr; All projects</a>
   <p class="label">13 · AI audit, workflow &amp; SOP · Training project</p>
   <h2 style="margin-top:10px">Lead follow-up for a <em class="acc">solo consultant</em></h2>
   <dl class="meta"><div><dt>Brief</dt><dd>"James", boutique solo consultant</dd></div><div><dt>Programme</dt><dd>TIBA AI Authority Challenge</dd></div><div><dt>Stack</dt><dd>Zapier · AI · Gmail · Sheets</dd></div></dl>
@@ -753,7 +739,7 @@ footer{padding-block:28px!important;margin-top:0!important}
   </div>
   <div class="flow"><ol><li><div class="node"><div class="ty">Sheets</div><div class="nm">Assistant types READY</div></div></li><li><div class="node"><div class="ty">Zapier</div><div class="nm">Row watched</div></div></li><li><div class="node"><div class="ty">AI</div><div class="nm">Writes the email</div></div></li><li><div class="node"><div class="ty">Gmail</div><div class="nm">Sends it</div></div></li><li><div class="node"><div class="ty">Docs + Sheets</div><div class="nm">Record + status</div></div></li></ol></div>
   <p class="note">The full 18-page audit, workflow map, SOP and prompt library are available on request.</p>
-      <nav class="pn" aria-label="More projects"></nav>
+      <p class="back"><a href="#work">&uarr; Back to all projects</a></p>
     </div>
   </article>
 
@@ -765,13 +751,26 @@ footer{padding-block:28px!important;margin-top:0!important}
       </div>
       <div>
         <div class="prose">
-          <p>I design websites and online stores for brands, then connect the systems behind them, so orders, payments and messages run on their own.</p>
-          <p>I'm also a <strong>nursing student</strong>, so I work the way nurses do: clear steps, accurate records, and checks that catch mistakes before customers see them.</p>
+          <p>I build websites and online stores for brands, and I help small businesses stop running on paper, memory and copy-paste. I look at how work actually moves through a business, find the steps a system should be doing, and build the automation, the guide and the customer-facing pages around it.</p>
+          <p>I'm also a <strong>nursing student</strong>. Nursing trains you to follow protocols, record everything accurately and catch the small slip before it becomes a big problem. I bring those habits to my work: clean handovers, records you can trust, and checks that stop mistakes before they reach a customer. It also means I understand how clinics and health businesses work from the inside.</p>
+          <p>In 2026 I won TIBA Academy's Job-Ready Certification Scholarship, and I've been building real projects ever since.</p>
         </div>
-        <div class="cert-row">
-          <figure class="shot cert-mini"><button type="button" data-cap="2026 Job-Ready Certification Scholarship, TIBA Academy (an ACTD-USA accredited training institute)."><img src="img/cert.jpg" alt="TIBA Academy scholarship certificate" width="900" height="1005"></button></figure>
-          <div><p class="label">Certified</p><p style="margin-top:6px;font-weight:600">2026 Job-Ready Certification Scholar, TIBA Academy</p><p class="muted" style="font-size:14px;margin-top:4px">An ACTD-USA accredited training institute.</p></div>
+        <div class="facts">
+          <div class="fact"><b>Websites</b><span>Stores, brand sites, landing pages</span></div>
+          <div class="fact"><b>Automation</b><span>n8n, Zapier, Telegram, AI</span></div>
+          <div class="fact"><b>Nursing</b><span>Student, health-tech minded</span></div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="credentials">
+    <div class="wrap cred">
+      <figure class="shot"><button type="button" data-cap="2026 Job-Ready Certification Scholarship, TIBA Academy (an ACTD-USA accredited training institute)."><img src="img/cert.jpg" alt="TIBA Academy scholarship announcement for Ajibola Aishat" width="900" height="1005"></button></figure>
+      <div>
+        <p class="label">Credentials</p>
+        <h2 style="font-size:clamp(32px,4.4vw,52px);margin-top:12px">2026 Job-Ready Certification <em class="acc">Scholar</em></h2>
+        <p class="muted" style="margin-top:14px;max-width:56ch">Awarded by TIBA Academy, The Iconic Brand Africa, an ACTD-USA accredited training institute.</p>
         <div class="tools" aria-label="Tools I use"><span>Website design</span><span>HTML, CSS &amp; JavaScript</span><span>n8n</span><span>Zapier</span><span>Google Sheets</span><span>Telegram bots</span><span>Flutterwave</span><span>AI prompt design</span><span>SOP writing</span><span>GitHub</span><span>Netlify</span></div>
       </div>
     </div>
@@ -791,9 +790,11 @@ footer{padding-block:28px!important;margin-top:0!important}
 
 <footer>
   <div class="wrap">
-    <div class="foot" style="margin-top:0;border-top:0;padding-top:0">
+    <p class="big">Let's build<br>something <span class="gold">that lasts.</span></p>
+    <p class="muted" style="margin-top:20px;max-width:56ch">Websites people enjoy using, and systems that quietly do the busywork behind them.</p>
+    <div class="foot">
       <span>© 2026 Ajibola Aishat · Website Designer · AI Automation Specialist</span>
-      <nav aria-label="Footer"><a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+      <nav aria-label="Footer"><a href="#process">Process</a><a href="#services">Services</a><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
     </div>
   </div>
 </footer>
@@ -876,29 +877,6 @@ footer{padding-block:28px!important;margin-top:0!important}
       try{ navigator.clipboard.writeText(b.dataset.copy).then(done,fallback); }catch(e){ fallback(); }
     });
   });
-})();
-</script>
-
-<script>
-(function(){
-  var cases=[].slice.call(document.querySelectorAll('[data-case]'));
-  var ids=cases.map(function(c){return c.id;});
-  var title=function(c){var h=c.querySelector('h2');return h?h.textContent.trim():c.id;};
-  cases.forEach(function(c,k){
-    var pn=c.querySelector('.pn');if(!pn)return;
-    var prev=cases[(k-1+cases.length)%cases.length],next=cases[(k+1)%cases.length];
-    pn.innerHTML='<a href="#'+prev.id+'"><small>&larr; Previous</small><b>'+title(prev)+'</b></a><a href="#'+next.id+'"><small>Next &rarr;</small><b>'+title(next)+'</b></a>';
-  });
-  function route(){
-    var h=location.hash.slice(1);
-    var on=ids.indexOf(h)>-1;
-    document.body.classList.toggle('viewing',on);
-    cases.forEach(function(c){c.classList.toggle('on',c.id===h);});
-    if(on){window.scrollTo(0,0);return;}
-    var t=h&&document.getElementById(h);
-    if(t){requestAnimationFrame(function(){t.scrollIntoView({behavior:'auto',block:'start'});});}
-  }
-  window.addEventListener('hashchange',route);route();
 })();
 </script>
 </body>
